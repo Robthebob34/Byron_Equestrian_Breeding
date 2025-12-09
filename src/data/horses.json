@@ -1,0 +1,336 @@
+{
+  "foals": [
+    {
+      "id": "foal-001",
+      "name": "Byron's Golden Dream",
+      "sire": "Grand Champion III",
+      "dam": "Starlight Melody",
+      "birthYear": 2024,
+      "gender": "Colt",
+      "color": "Bay",
+      "height": "Expected 16.2hh",
+      "price": "POA",
+      "status": "Available",
+      "description": "Exceptional movement and temperament. This stunning colt shows great potential for dressage with his naturally uphill balance and elastic gaits.",
+      "images": ["/images/horses/foals/foal1.jpg"],
+      "pedigree": {
+        "sireOfSire": "Olympic Gold",
+        "damOfSire": "Royal Princess",
+        "sireOfDam": "Dancing Star",
+        "damOfDam": "Melody's Grace"
+      }
+    },
+    {
+      "id": "foal-002",
+      "name": "Byron's Silver Star",
+      "sire": "Silverado",
+      "dam": "Evening Star",
+      "birthYear": 2024,
+      "gender": "Filly",
+      "color": "Grey",
+      "height": "Expected 16.0hh",
+      "price": "$25,000",
+      "status": "Available",
+      "description": "Beautiful grey filly with outstanding bloodlines. Shows natural talent for jumping with her careful technique and brave attitude.",
+      "images": ["/images/horses/foals/foal2.webp"],
+      "pedigree": {
+        "sireOfSire": "Silver Shadow",
+        "damOfSire": "Crystal Clear",
+        "sireOfDam": "Northern Lights",
+        "damOfDam": "Star Gazer"
+      }
+    },
+    {
+      "id": "foal-003",
+      "name": "Byron's Midnight Sun",
+      "sire": "Dark Knight",
+      "dam": "Sunshine Lady",
+      "birthYear": 2024,
+      "gender": "Colt",
+      "color": "Black",
+      "height": "Expected 17.0hh",
+      "price": "$30,000",
+      "status": "Reserved",
+      "description": "Striking black colt with exceptional presence. Combines power and elegance, ideal prospect for upper-level dressage.",
+      "images": ["/images/horses/foals/foal3.jpg"],
+      "pedigree": {
+        "sireOfSire": "Black Diamond",
+        "damOfSire": "Night Queen",
+        "sireOfDam": "Summer Breeze",
+        "damOfDam": "Lady Sunshine"
+      }
+    }
+  ],
+  "youngHorsesForSale": [
+    {
+      "id": "young-001",
+      "name": "Byron's Rising Star",
+      "sire": "Stardust",
+      "dam": "Morning Glory",
+      "birthYear": 2022,
+      "gender": "Gelding",
+      "color": "Chestnut",
+      "height": "16.1hh",
+      "price": "$45,000",
+      "status": "Available",
+      "discipline": "Dressage",
+      "level": "Started under saddle",
+      "description": "Talented young gelding showing great promise in dressage. Easy to handle, excellent work ethic, and beautiful movement.",
+      "images": ["/images/horses/young-horses/Colt1.jpeg"],
+      "videos": ["https://youtube.com/placeholder"],
+      "pedigree": {
+        "sireOfSire": "Star Power",
+        "damOfSire": "Dust Princess",
+        "sireOfDam": "Glory Days",
+        "damOfDam": "Morning Mist"
+      }
+    },
+    {
+      "id": "young-002",
+      "name": "Byron's Bold Spirit",
+      "sire": "Brave Heart",
+      "dam": "Spirit Dancer",
+      "birthYear": 2021,
+      "gender": "Mare",
+      "color": "Bay",
+      "height": "16.3hh",
+      "price": "$55,000",
+      "status": "Available",
+      "discipline": "Show Jumping",
+      "level": "Competing 1.10m",
+      "description": "Athletic mare with natural jumping ability. Careful, scopey, and brave. Ready to progress to higher levels.",
+      "images": ["/images/horses/young-horses/filly1.jpeg"],
+      "videos": ["https://youtube.com/placeholder"],
+      "pedigree": {
+        "sireOfSire": "Heart of Gold",
+        "damOfSire": "Brave Lady",
+        "sireOfDam": "Dance Master",
+        "damOfDam": "Spirit Wind"
+      }
+    }
+  ],
+  "broodmares": [
+    {
+      "id": "mare-001",
+      "name": "Starlight Melody",
+      "sire": "Dancing Star",
+      "dam": "Melody's Grace",
+      "birthYear": 2015,
+      "color": "Bay",
+      "height": "16.2hh",
+      "description": "Foundation mare of our breeding program. Producer of multiple premium foals with excellent temperaments and movement.",
+      "images": ["/images/horses/placeholder-mare-1.jpg"],
+      "offspring": ["Byron's Golden Dream", "Byron's Dancing Queen"],
+      "achievements": ["Premium Mare Status", "State Champion 2019"],
+      "pedigree": {
+        "sireOfSire": "Northern Dancer",
+        "damOfSire": "Star Princess",
+        "sireOfDam": "Grace Note",
+        "damOfDam": "Sweet Melody"
+      }
+    },
+    {
+      "id": "mare-002",
+      "name": "Evening Star",
+      "sire": "Northern Lights",
+      "dam": "Star Gazer",
+      "birthYear": 2016,
+      "color": "Grey",
+      "height": "16.0hh",
+      "description": "Elegant grey mare with exceptional bloodlines. Her foals inherit her beautiful movement and calm temperament.",
+      "images": ["/images/horses/placeholder-mare-2.jpg"],
+      "offspring": ["Byron's Silver Star", "Byron's Evening Glow"],
+      "achievements": ["Reserve Champion Mare 2020"],
+      "pedigree": {
+        "sireOfSire": "Light Fantastic",
+        "damOfSire": "Aurora",
+        "sireOfDam": "Star Seeker",
+        "damOfDam": "Night Sky"
+      }
+    },
+    {
+      "id": "mare-003",
+      "name": "Sunshine Lady",
+      "sire": "Summer Breeze",
+      "dam": "Lady Sunshine",
+      "birthYear": 2014,
+      "color": "Chestnut",
+      "height": "16.3hh",
+      "description": "Proven producer of quality sport horses. Known for passing on her athletic ability and trainable mind.",
+      "images": ["/images/horses/placeholder-mare-3.jpg"],
+      "offspring": ["Byron's Midnight Sun", "Byron's Summer Dream"],
+      "achievements": ["Elite Mare Status", "National Champion 2018"],
+      "pedigree": {
+        "sireOfSire": "Breeze Away",
+        "damOfSire": "Summer Song",
+        "sireOfDam": "Lord Sunshine",
+        "damOfDam": "Lady Grace"
+      }
+    }
+  ],
+  "stallions": [
+    {
+      "id": "stallion-001",
+      "name": "Grand Champion III",
+      "sire": "Olympic Gold",
+      "dam": "Royal Princess",
+      "birthYear": 2012,
+      "color": "Bay",
+      "height": "17.0hh",
+      "studFee": "$3,500",
+      "description": "Our premier stallion with proven offspring competing at international level. Passes on his exceptional movement, power, and temperament.",
+      "images": ["/images/horses/stallion1.jpg"],
+      "achievements": [
+        "Grand Prix Dressage",
+        "National Champion 2017",
+        "Approved Stallion - Multiple Studbooks"
+      ],
+      "offspring": ["Byron's Golden Dream", "Champion's Pride", "Grand Victory"],
+      "pedigree": {
+        "sireOfSire": "Gold Standard",
+        "damOfSire": "Olympic Dream",
+        "sireOfDam": "Royal Highness",
+        "damOfDam": "Princess Grace"
+      }
+    },
+    {
+      "id": "stallion-002",
+      "name": "Silverado",
+      "sire": "Silver Shadow",
+      "dam": "Crystal Clear",
+      "birthYear": 2014,
+      "color": "Grey",
+      "height": "16.3hh",
+      "studFee": "$2,500",
+      "description": "Versatile stallion producing quality sport horses for both dressage and jumping. Known for improving rideability.",
+      "images": ["/images/horses/placeholder-stallion-2.jpg"],
+      "achievements": [
+        "Prix St. Georges Champion",
+        "1.30m Show Jumping",
+        "Approved Stallion"
+      ],
+      "offspring": ["Byron's Silver Star", "Silver Lining", "Crystal Dream"],
+      "pedigree": {
+        "sireOfSire": "Shadow Dancer",
+        "damOfSire": "Silver Belle",
+        "sireOfDam": "Clear Water",
+        "damOfDam": "Crystal Queen"
+      }
+    }
+  ],
+  "youngHorsesInTraining": [
+    {
+      "id": "training-001",
+      "name": "Byron's Future Star",
+      "sire": "Grand Champion III",
+      "dam": "Evening Star",
+      "birthYear": 2021,
+      "gender": "Gelding",
+      "color": "Grey",
+      "height": "16.2hh",
+      "discipline": "Dressage",
+      "currentLevel": "Training Level",
+      "trainer": "Sarah Mitchell",
+      "description": "Exciting young prospect showing exceptional talent for dressage. Currently in professional training program.",
+      "images": ["/images/horses/placeholder-training-1.jpg"],
+      "forSale": false
+    },
+    {
+      "id": "training-002",
+      "name": "Byron's Bold Move",
+      "sire": "Silverado",
+      "dam": "Starlight Melody",
+      "birthYear": 2020,
+      "gender": "Mare",
+      "color": "Bay",
+      "height": "16.1hh",
+      "discipline": "Show Jumping",
+      "currentLevel": "1.20m",
+      "trainer": "James Cooper",
+      "description": "Talented jumping mare developing rapidly. Careful and scopey with a great attitude.",
+      "images": ["/images/horses/placeholder-training-2.jpg"],
+      "forSale": false
+    },
+    {
+      "id": "training-003",
+      "name": "Byron's Diamond",
+      "sire": "Dark Knight",
+      "dam": "Crystal Clear",
+      "birthYear": 2022,
+      "gender": "Gelding",
+      "color": "Black",
+      "height": "16.3hh",
+      "discipline": "Eventing",
+      "currentLevel": "Started cross-country",
+      "trainer": "Emma Williams",
+      "description": "Brave and athletic young horse with potential for eventing. Great brain and work ethic.",
+      "images": ["/images/horses/placeholder-training-3.jpg"],
+      "forSale": false
+    }
+  ],
+  "performanceTeam": [
+    {
+      "id": "performance-001",
+      "name": "Byron's Grand Victory",
+      "sire": "Grand Champion III",
+      "dam": "Victory Dance",
+      "birthYear": 2016,
+      "gender": "Gelding",
+      "color": "Bay",
+      "height": "17.0hh",
+      "discipline": "Dressage",
+      "currentLevel": "Grand Prix",
+      "rider": "Alexandra Byron",
+      "description": "Our flagship competition horse. Currently competing at Grand Prix level with international aspirations.",
+      "images": ["/images/horses/placeholder-performance-1.jpg"],
+      "achievements": [
+        "National Grand Prix Champion 2023",
+        "State Champion 2022",
+        "Selected for National Squad"
+      ],
+      "forSale": false
+    },
+    {
+      "id": "performance-002",
+      "name": "Byron's High Flyer",
+      "sire": "Silverado",
+      "dam": "Flying High",
+      "birthYear": 2017,
+      "gender": "Mare",
+      "color": "Grey",
+      "height": "16.2hh",
+      "discipline": "Show Jumping",
+      "currentLevel": "1.40m",
+      "rider": "Michael Byron",
+      "description": "Exciting show jumper competing at national level. Careful, brave, and incredibly athletic.",
+      "images": ["/images/horses/placeholder-performance-2.jpg"],
+      "achievements": [
+        "World Cup Qualifier 2023",
+        "State Champion 1.30m 2022",
+        "Young Horse Champion 2021"
+      ],
+      "forSale": false
+    },
+    {
+      "id": "performance-003",
+      "name": "Byron's All Star",
+      "sire": "Grand Champion III",
+      "dam": "Starlight Melody",
+      "birthYear": 2018,
+      "gender": "Gelding",
+      "color": "Chestnut",
+      "height": "16.3hh",
+      "discipline": "Eventing",
+      "currentLevel": "CCI3*",
+      "rider": "Sophie Byron",
+      "description": "Talented eventer with the heart of a lion. Excels in all three phases.",
+      "images": ["/images/horses/placeholder-performance-3.jpg"],
+      "achievements": [
+        "CCI3* Completion",
+        "State Eventing Champion 2023",
+        "Best Dressage Score CCI2* 2022"
+      ],
+      "forSale": false
+    }
+  ]
+}
